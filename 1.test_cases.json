@@ -1,0 +1,152 @@
+[
+  {
+    "name": "lead_qualification",
+    "prompt": "What is lead qualification?",
+    "grading_criteria": "Should explain lead qualification concept, mention frameworks like BANT/MEDDIC, and explain why it's important in the sales process."
+  },
+  {
+    "name": "qualifying_b2b_lead",
+    "prompt": "What questions should I ask to qualify a B2B lead?",
+    "grading_criteria": "List of questions covering Budget, Authority, Need, Timeline, pain points, decision-making process, and current solutions."
+  },
+  {
+    "name": "identify_decision_maker",
+    "prompt": "How do I identify a decision-maker in an organization?",
+    "grading_criteria": "Tips on identifying stakeholders, questions to ask, typical titles (CTO, VP, Director), and how to navigate organizational hierarchy."
+  },
+  {
+    "name": "warm_vs_cold_lead",
+    "prompt": "What's the difference between a warm and cold lead?",
+    "grading_criteria": "Clear distinction: warm lead shows interest/engagement, cold lead has no prior interaction; characteristics of each."
+  },
+  {
+    "name": "qualified_lead_bant",
+    "prompt": "I have a lead with budget $100k, decision-maker confirmed, need is urgent, timeline is 1 month. Is this qualified?",
+    "grading_criteria": "Yes, this is a highly qualified lead. Provide reasoning: all BANT criteria met, and suggest next steps like scheduling demo/proposal."
+  },
+  {
+    "name": "long_timeline_lead",
+    "prompt": "Lead says 'maybe in 6 months' - what should I do?",
+    "grading_criteria": "This is a long timeline, suggest nurturing campaign, periodic check-ins, add to CRM with follow-up date, not high priority."
+  },
+  {
+    "name": "bant_framework",
+    "prompt": "What is BANT framework?",
+    "grading_criteria": "Budget, Authority, Need, Timeline - explain each component with examples."
+  },
+  {
+    "name": "lead_scoring",
+    "prompt": "How do I score leads?",
+    "grading_criteria": "Lead scoring methodology, point system, criteria like engagement, fit, behavior, and demographic factors."
+  },
+  {
+    "name": "enterprise_lead_action",
+    "prompt": "Company has 1000 employees, $500k budget, CTO is interested. What's next?",
+    "grading_criteria": "Highly qualified enterprise lead, recommend immediate action: schedule executive demo, prepare custom proposal, assign senior sales rep."
+  },
+  {
+    "name": "low_budget_lead",
+    "prompt": "Lead has no budget but loves our product. Should I pursue?",
+    "grading_criteria": "Low priority, suggest nurturing, explore creative financing, identify if they can allocate budget later, don't invest heavy resources immediately."
+  },
+  {
+    "name": "proposal_sections",
+    "prompt": "What should be included in a sales proposal?",
+    "grading_criteria": "Key sections: Executive Summary, Problem Statement, Proposed Solution, Pricing, Timeline, ROI, Terms & Conditions, Next Steps."
+  },
+  {
+    "name": "executive_summary_cloud",
+    "prompt": "Write an executive summary for a cloud storage solution proposal.",
+    "grading_criteria": "Brief compelling summary (3-4 paragraphs) highlighting client's need, proposed solution benefits, value proposition, call-to-action."
+  },
+  {
+    "name": "pricing_structure",
+    "prompt": "How do I structure pricing in a proposal?",
+    "grading_criteria": "Options: tiered pricing, per-user, one-time vs subscription, breakdown of costs, payment terms, discounts if applicable."
+  },
+  {
+    "name": "proposal_vs_quote",
+    "prompt": "What's the difference between a proposal and a quote?",
+    "grading_criteria": "Proposal is comprehensive (problem, solution, value), quote is just pricing; explain when to use each."
+  },
+  {
+    "name": "problem_statement_data_security",
+    "prompt": "Help me write a problem statement for a company struggling with data security.",
+    "grading_criteria": "Problem statement addressing security vulnerabilities, business impact, compliance risks, current solution gaps."
+  },
+  {
+    "name": "proposal_length",
+    "prompt": "How long should a proposal be?",
+    "grading_criteria": "Typically 5-15 pages for standard proposals, longer for complex enterprise deals; emphasize quality over quantity; executive summary crucial."
+  },
+  {
+    "name": "proposal_cta",
+    "prompt": "What's a good call-to-action for a proposal?",
+    "grading_criteria": "Clear next steps: schedule meeting, sign contract, start pilot, contact by specific date; make it easy and specific."
+  },
+  {
+    "name": "competitor_comparison",
+    "prompt": "Should I include competitor comparison in my proposal?",
+    "grading_criteria": "Depends on situation; focus on your strengths vs competitors, avoid negative talk, use only when explicitly requested."
+  },
+  {
+    "name": "proposal_timeline",
+    "prompt": "Create a timeline section for 3-month software implementation.",
+    "grading_criteria": "Month 1: Discovery & Planning, Month 2: Development & Configuration, Month 3: Testing & Deployment; include milestones."
+  },
+  {
+    "name": "proposal_stand_out",
+    "prompt": "How do I make my proposal stand out?",
+    "grading_criteria": "Personalization, clear ROI, professional design, address specific pain points, include testimonials/case studies, strong executive summary."
+  },
+  {
+    "name": "customer_objection_expensive",
+    "prompt": "Customer says 'It's too expensive' - how do I respond?",
+    "grading_criteria": "Reframe value vs cost, break down ROI, offer payment plans, compare to cost of doing nothing, understand budget constraints."
+  },
+  {
+    "name": "common_sales_objections",
+    "prompt": "What are common sales objections?",
+    "grading_criteria": "Price, timing, competition, authority, trust, need; list and briefly explain each."
+  },
+  {
+    "name": "think_about_it_objection",
+    "prompt": "Prospect says 'I need to think about it' - what does this mean?",
+    "grading_criteria": "Often a hidden objection; ask clarifying questions to uncover real concern; suggest specific follow-up time."
+  },
+  {
+    "name": "current_solution_objection",
+    "prompt": "How do I handle 'We're happy with our current solution'?",
+    "grading_criteria": "Don't attack competitor; explore pain points; ask about future needs; share unique value proposition; stay persistent but respectful."
+  },
+  {
+    "name": "doubt_company_ability",
+    "prompt": "Customer doubts our company's ability to deliver. How to respond?",
+    "grading_criteria": "Share case studies, testimonials, certifications; offer pilot/trial; introduce reference customers; address specific concerns."
+  },
+  {
+    "name": "sales_pipeline_stages",
+    "prompt": "What are the stages in a sales pipeline?",
+    "grading_criteria": "Prospecting, Qualification, Meeting/Demo, Proposal, Negotiation, Closed Won/Lost; may vary by organization."
+  },
+  {
+    "name": "prioritize_pipeline_deals",
+    "prompt": "How do I prioritize deals in my pipeline?",
+    "grading_criteria": "Consider deal size, probability to close, timeline, strategic importance, lead score, resource requirements."
+  },
+  {
+    "name": "healthy_pipeline_ratio",
+    "prompt": "What's a healthy pipeline coverage ratio?",
+    "grading_criteria": "Typically 3:1 to 5:1 (pipeline value vs quota); depends on industry, close rate, and sales cycle length."
+  },
+  {
+    "name": "stalled_deals_action",
+    "prompt": "I have 20 deals in proposal stage for 2 months. What should I do?",
+    "grading_criteria": "Warning sign of stalled deals; follow up urgently, identify blockers, re-qualify, ask for commitment or close."
+  },
+  {
+    "name": "crm_update_frequency",
+    "prompt": "How often should I update my CRM?",
+    "grading_criteria": "Daily or after every interaction; accurate data crucial for forecasting, pipeline health, and team collaboration."
+  }
+]
