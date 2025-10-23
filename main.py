@@ -4,10 +4,12 @@ import time
 from api_client_async import create_session, stream_response
 from grader import grade_response
 from dotenv import load_dotenv
+import os
 from loguru import logger
+from verify_jwt import is_jwt_valid
 CONCURRENCY = 30  # change as needed
 SEM = asyncio.Semaphore(CONCURRENCY)
-
+JWT_TOKEN = os.environ.get("JWT_COOKIE")
 async def run_test(test):
     async with SEM:
         start = time.time()
@@ -31,7 +33,15 @@ async def run_test(test):
         #     return {"name": test.get("name"), "error": str(e)}
 
 async def main():
-    with open("1.test_cases.json") as f:
+    logger.info("Starting the main function...")
+
+    if not is_jwt_valid("eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InBhdmFuLnByYXNhZEBjcHJpbWUuY29tIiwidXNlcklkIjoiNjhmMzZiNDkxOTE2MDM4MDhkMGExNDI1IiwiaWF0IjoxNzYxMjE5NDU3LCJleHAiOjE3NjEyMjIxNTd9.RNGwnPkEPMRPT5oJ51kdi1a1TWiq2f4pAu1FETFtSWg"):
+        
+        print("the jwt has expired")
+        return
+    else: 
+        print("jwt is valid")
+    with open("2.test_cases.json", "r", encoding="utf-8") as f:
         tests = json.load(f)
 
     tasks = [asyncio.create_task(run_test(t)) for t in tests]
